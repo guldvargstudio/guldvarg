@@ -49,7 +49,7 @@ const projectEntries: Omit<ProjectMeta, "thumbnail">[] = [
 			text: "Kristofer is a highly skilled UX/UI designer with a strong combination of creativity, structure, and systematic thinking. He laid the foundation for our design system and significantly elevated both the team and the product.\nHe works very efficiently and consistently delivers solutions that exceed expectations — both through the quality of the details and the overall user experience.",
 			by: "Anna Dymling, Founder, Oh!Garden",
 		},
-		tags: ["Art Direction", "UI / UX", "Design system", "Web", "iOS", "Android", "User Interviews"],
+		tags: ["UI / UX", "Design system", "Art Direction", "Web", "iOS", "Android", "User Interviews"],
 		background: projectBackground("#D3D9CF"),
 	},
 	{
@@ -75,7 +75,7 @@ const projectEntries: Omit<ProjectMeta, "thumbnail">[] = [
 			text: "Kristofer has laid the foundation for the form and design of our new Libris search exceptionally. It's evident that he enjoys what he does! He is serious, systematic, and motivated, and with his extensive experience, he listens curiously to feedback from others. Creativity combined with an eye for detail means that he delivers well-thought-out solutions beyond expectations.",
 			by: "Maria Kadesjö, Head of Development and Design, National Library of Sweden",
 		},
-		tags: ["Art Direction", "UI / UX", "Design system", "Web", "User Interviews"],
+		tags: ["UI / UX", "Design system", "Art Direction", "Web", "User Interviews"],
 		background: projectBackground("#dceae5"),
 	},
 	{
@@ -101,7 +101,7 @@ const projectEntries: Omit<ProjectMeta, "thumbnail">[] = [
 			text: "Kristofer was given the project scope to establish a new design system for Halebop and ended up not only delivering above and beyond the original scope, but he also became a core contributor in the Halebop team. His approach was refreshing and integral to where Halebop is today.",
 			by: "Emma Craig, Head of halebop",
 		},
-		tags: ["Art Direction", "UI / UX", "Design system", "Web", "iOS", "Android", "User Interviews"],
+		tags: ["UI / UX", "Design system", "Art Direction", "Web", "iOS", "Android", "User Interviews"],
 		background: projectBackground("#E2F3EF"),
 	},
 	{
@@ -114,7 +114,7 @@ const projectEntries: Omit<ProjectMeta, "thumbnail">[] = [
 			text: "With an eye for detail and a comprehensive systematic approach to problem solving and design, Kristofer is a very valuable contributor to both product solutions and as a team player. His long experience is also reflected in his humble approach and very likeable personality.",
 			by: "Patrik Axelsson, VP Product, Soundtrack",
 		},
-		tags: ["Art Direction", "UI / UX", "Design system", "Icons", "Cover art", "Web", "iOS", "Android", "User Interviews"],
+		tags: ["UI / UX", "Design system", "Art Direction", "Icons", "Cover art", "Web", "iOS", "Android", "User Interviews"],
 		background: projectBackground("#D6D6D6"),
 	},
 	{
@@ -127,7 +127,7 @@ const projectEntries: Omit<ProjectMeta, "thumbnail">[] = [
 			text: "Kristofer is one of a kind. Wise, experienced and at the same time all-seeing and curious. With integrity and laser precision, he always delivers beyond expectations.",
 			by: "Martin Collsiöö, UX Lead, TUI",
 		},
-		tags: ["UI / UX", "Art Direction", "Design system", "Web", "Email / crm"],
+		tags: ["UI / UX", "Design system", "Art Direction", "Web", "Email / crm"],
 		background: projectBackground("#89D4F6"),
 	},
 	{
@@ -140,7 +140,7 @@ const projectEntries: Omit<ProjectMeta, "thumbnail">[] = [
 			text: "Kristofer is always full of creative ideas and positive energy. He creates awesome designs and user flows, seeks and listen to feedback. He's really good to sell and explain his ideas and show how they fit in the bigger picture.",
 			by: "Kristina Trossmo, Agile Coach, Com Hem",
 		},
-		tags: ["Art Direction", "UI / UX", "Design system", "Web"],
+		tags: ["UI / UX", "Design system", "Art Direction", "Web"],
 		background: projectBackground("#D4DDD4"),
 	},
 	{
